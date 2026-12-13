@@ -1,0 +1,16 @@
+{
+  "name": "chingchiehwang-arcade-realtime",
+  "private": true,
+  "version": "1.0.0",
+  "description": "WebSocket service that runs live games of The Mind",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch --env-file-if-exists=.env src/index.js"
+  },
+  "dependencies": {
+    "@chingchiehwang/arcade-core": "^1.2.0",
+    "ws": "^8.23.0"
+  }
+}
